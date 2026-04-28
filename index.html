@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiet Time Online – Launch Campaign Case Study</title>
+<meta name="description" content="The campaign that brought 50+ years of Quiet Time online. Emails, landing page, and social, in one place.">
+<meta property="og:title" content="Quiet Time Online – Launch Campaign Case Study">
+<meta property="og:description" content="Emails, landing page, and social. One launch.">
+<meta property="og:image" content="assets/og/og-launch.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f303d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='8' width='38' height='48' rx='6' fill='%23f8be27'/%3E%3Crect x='18' y='14' width='38' height='48' rx='6' fill='%23d4a017' opacity='.85'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #faf3eb;
+    --cream-2: #f3e8d6;
+    --tan: #edd5bb;
+    --paper: #ffffff;
+    --dark-teal: #0f303d;
+    --teal-2: #13384a;
+    --teal: #1c6c82;
+    --mid-teal: #1da6bd;
+    --gold: #f8be27;
+    --gold-dark: #d4a017;
+    --ink: #0f303d;
+    --ink-2: #374151;
+    --muted: #6b7280;
+    --soft: #d1d5db;
+    --hairline: rgba(15, 48, 61, 0.08);
+    --shadow-sm: 0 4px 18px rgba(15, 48, 61, 0.06);
+    --shadow-md: 0 16px 40px rgba(15, 48, 61, 0.10);
+    --shadow-lg: 0 28px 80px rgba(15, 48, 61, 0.18);
+    --radius: 16px;
+    --radius-lg: 22px;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    color: var(--ink-2);
+    background: var(--cream);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.55;
+  }
+
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; }
+
+  /* ===== Topbar ===== */
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    background: rgba(250, 243, 235, 0.78);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .topbar .inner {
+    max-width: 1280px; margin: 0 auto;
+    padding: 14px clamp(20px, 4vw, 40px);
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600; font-size: 17px; color: var(--ink);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+  }
+  .brand .dot {
+    width: 14px; height: 14px; border-radius: 4px;
+    background: var(--gold);
+    box-shadow: 0 0 0 3px rgba(248, 190, 39, 0.18);
+  }
+  .topbar .meta {
+    font-size: 12px; font-weight: 600;
+    color: var(--teal); letter-spacing: 1.6px; text-transform: uppercase;
+  }
+  @media (max-width: 540px) {
+    .topbar .meta { display: none; }
+  }
+
+  /* ===== Hero ===== */
+  .hero {
+    position: relative; overflow: hidden;
+    padding: clamp(72px, 14vh, 160px) clamp(20px, 4vw, 40px) clamp(80px, 12vh, 140px);
+    background:
+      radial-gradient(900px 500px at 90% -10%, rgba(248,190,39,0.18), transparent 60%),
+      radial-gradient(700px 500px at -10% 100%, rgba(29,166,189,0.12), transparent 60%),
+      var(--cream);
+  }
+  .hero-inner { max-width: 1100px; margin: 0 auto; }
+  .kicker {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 8px 16px; border-radius: 100px;
+    background: var(--paper);
+    border: 1px solid var(--tan);
+    font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase;
+    color: var(--teal);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 28px;
+  }
+  .kicker .star { color: var(--gold-dark); }
+  .hero h1 {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(44px, 7.4vw, 96px);
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin: 0 0 28px 0;
+  }
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 500;
+    color: var(--mid-teal);
+  }
+  .hero .lead {
+    max-width: 720px;
+    font-size: clamp(17px, 1.6vw, 21px);
+    line-height: 1.55;
+    color: var(--ink-2);
+    margin: 0 0 44px 0;
+  }
+  .hero-meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    padding: 22px 26px;
+    background: var(--paper);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    font-size: 14px;
+  }
+  .hero-meta div { color: var(--muted); }
+  .hero-meta strong { color: var(--ink); display: block; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 4px; color: var(--teal); }
+
+  /* ===== Sections ===== */
+  .section {
+    padding: clamp(72px, 12vh, 140px) clamp(20px, 4vw, 40px);
+  }
+  .section-light { background: var(--paper); }
+  .section-cream { background: var(--cream); }
+  .section-dark {
+    background:
+      radial-gradient(900px 500px at 10% -10%, rgba(29,166,189,0.18), transparent 60%),
+      radial-gradient(700px 500px at 110% 100%, rgba(248,190,39,0.10), transparent 60%),
+      var(--dark-teal);
+    color: rgba(255,255,255,0.86);
+  }
+
+  .section-head {
+    max-width: 760px; margin: 0 auto 56px;
+    text-align: center;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 14px;
+  }
+  .eyebrow-light { color: var(--gold); }
+  .section-head h2 {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(32px, 4.4vw, 56px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin: 0 0 18px 0;
+  }
+  .section-head h2 em { font-style: italic; font-weight: 500; color: var(--mid-teal); }
+  .h2-light { color: #ffffff !important; }
+  .h2-light em { color: var(--gold) !important; }
+  .section-head p {
+    font-size: clamp(16px, 1.4vw, 19px);
+    color: var(--ink-2);
+    margin: 0;
+    max-width: 600px; margin-left: auto; margin-right: auto;
+  }
+  .lead-light { color: rgba(255,255,255,0.78) !important; }
+
+  /* ===== Landing Figure ===== */
+  .landing-figure {
+    max-width: 1200px; margin: 0 auto;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--hairline);
+    background: var(--cream);
+  }
+  .landing-figure img { display: block; width: 100%; }
+  .caption {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 12px; font-weight: 600;
+    color: var(--muted);
+    letter-spacing: 1.4px; text-transform: uppercase;
+  }
+
+  /* ===== OG Card ===== */
+  .og-card {
+    max-width: 720px; margin: 0 auto;
+    background: var(--paper);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    color: var(--ink-2);
+  }
+  .og-card img {
+    width: 100%; aspect-ratio: 1200/630; object-fit: cover;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .og-meta {
+    padding: 20px 22px;
+  }
+  .og-domain {
+    font-size: 11px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .og-title {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600;
+    font-size: 19px; line-height: 1.3;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .og-desc {
+    font-size: 14px; line-height: 1.5; color: var(--muted);
+  }
+
+  /* ===== Email grid ===== */
+  .email-grid {
+    max-width: 1280px; margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: clamp(20px, 2.4vw, 32px);
+  }
+  .email-tile {
+    margin: 0;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .email-tile .badge {
+    align-self: flex-start;
+    padding: 6px 14px;
+    border-radius: 100px;
+    background: var(--cream);
+    border: 1px solid var(--tan);
+    color: var(--teal);
+    font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+  }
+  .email-tile img {
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--hairline);
+    background: var(--cream);
+  }
+  .email-tile figcaption {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  /* ===== Social grid ===== */
+  .social-grid {
+    max-width: 1280px; margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: clamp(14px, 1.8vw, 22px);
+  }
+  .social-grid img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--hairline);
+    transition: transform .35s ease, box-shadow .35s ease;
+  }
+  .social-grid img:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* ===== Footer ===== */
+  footer {
+    background: var(--dark-teal);
+    color: rgba(255,255,255,0.7);
+    padding: 36px clamp(20px, 4vw, 40px);
+  }
+  .footer-inner {
+    max-width: 1280px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; flex-wrap: wrap;
+    font-size: 13px;
+  }
+  footer a {
+    color: var(--gold);
+    text-decoration: none; font-weight: 600;
+    border-bottom: 1px solid rgba(248, 190, 39, 0.4);
+  }
+  footer a:hover { border-bottom-color: var(--gold); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="#top">
+      <span class="dot"></span>
+      Quiet Time Online
+    </a>
+    <span class="meta">Launch Campaign · May 2026</span>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="kicker"><span class="star">★</span> Launch Day · Sunday, May 4, 2026</div>
+    <h1>A new home for <em>Quiet Time.</em></h1>
+    <p class="lead">After more than 50 years in print, the daily Bible study trusted by families and churches arrives online. Calmer, cleaner, and built for every age – from preschool to senior adult.</p>
+    <div class="hero-meta">
+      <div><strong>Channels</strong>Email · Landing · Social · Open Graph</div>
+      <div><strong>Audience</strong>Existing readers + new families</div>
+      <div><strong>Window</strong>10-day arc into launch</div>
+      <div><strong>Brand</strong>Word of Life</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light" id="landing">
+  <div class="section-head">
+    <span class="eyebrow">The Landing Page</span>
+    <h2>One passage. Every age. <em>Every day.</em></h2>
+    <p>The home for new families and existing readers. A clear promise, a simple offer, and a real preview of the app.</p>
+  </div>
+  <figure class="landing-figure">
+    <img src="assets/landing/landing-hero.png" alt="Quiet Time landing page hero" loading="lazy">
+  </figure>
+  <p class="caption">quiettime.life · v2 hero</p>
+</section>
+
+<section class="section section-dark" id="og">
+  <div class="section-head">
+    <span class="eyebrow eyebrow-light">The Open Graph</span>
+    <h2 class="h2-light">How it shows up <em>everywhere else.</em></h2>
+    <p class="lead-light">When the link gets shared in a text, on Slack, on Facebook, this is the card that lands.</p>
+  </div>
+  <div class="og-card">
+    <img src="assets/og/og-launch.png" alt="Open Graph image: Quiet Time by Word of Life. now online.">
+    <div class="og-meta">
+      <div class="og-domain">quiettime.life</div>
+      <div class="og-title">Quiet Time – One passage. Every age. Every day.</div>
+      <div class="og-desc">The daily Bible study trusted by families and churches for over 50 years, completely redesigned online.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light" id="emails">
+  <div class="section-head">
+    <span class="eyebrow">The Emails</span>
+    <h2>A 10-day arc into <em>launch.</em></h2>
+    <p>Three sends. One story. Each builds on the last.</p>
+  </div>
+  <div class="email-grid">
+    <figure class="email-tile">
+      <span class="badge">Send 01 · 6 days out</span>
+      <img src="assets/emails/email-01-announcement.png" alt="Announcement email" loading="lazy">
+      <figcaption>The big reveal. Same Quiet Time, brand new home.</figcaption>
+    </figure>
+    <figure class="email-tile">
+      <span class="badge">Send 02 · 2 days out</span>
+      <img src="assets/emails/email-02-2-days-out.png" alt="Two days out reminder" loading="lazy">
+      <figcaption>A gentle reminder. Sunday is almost here.</figcaption>
+    </figure>
+    <figure class="email-tile">
+      <span class="badge">Send 03 · Launch Day</span>
+      <img src="assets/emails/email-03-launch-day.png" alt="Launch day email" loading="lazy">
+      <figcaption>It's here. Open the app and start the day.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section-cream" id="social">
+  <div class="section-head">
+    <span class="eyebrow">The Social Set</span>
+    <h2>Eight moments. <em>One voice.</em></h2>
+    <p>A typographic moodboard for the feed. The brand at a glance.</p>
+  </div>
+  <div class="social-grid">
+    <img src="assets/social/qt-01-now-online.png" alt="Quiet Time is now online" loading="lazy">
+    <img src="assets/social/qt-19-read-respond-pray-live.png" alt="Read. Respond. Pray. Live." loading="lazy">
+    <img src="assets/social/qt-20-a-quieter-way.png" alt="A quieter way" loading="lazy">
+    <img src="assets/social/qt-10-five-minutes.png" alt="Five minutes" loading="lazy">
+    <img src="assets/social/qt-04-the-two-questions.png" alt="The two questions" loading="lazy">
+    <img src="assets/social/qt-06-together.png" alt="Together" loading="lazy">
+    <img src="assets/social/qt-07-three-generations-psalm-23.png" alt="Three generations, Psalm 23" loading="lazy">
+    <img src="assets/social/qt-13-sixty-three-years.png" alt="Sixty-three years" loading="lazy">
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>Quiet Time Online · Launch Campaign · 2026 · Word of Life</div>
+    <a href="https://quiettime.life" target="_blank" rel="noopener">quiettime.life →</a>
+  </div>
+</footer>
+
+</body>
+</html>
